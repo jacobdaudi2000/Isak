@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Profile</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: pink;
+    }
+
+    .vertical-menu {
+      width: 200px;
+      background-color: #333;
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      padding-top: 20px;
+    }
+
+    .vertical-menu a {
+      color: white;
+      padding: 12px;
+      text-decoration: none;
+      display: block;
+      text-align: center;
+    }
+
+    .vertical-menu a:hover {
+      background-color: #575757;
+    }
+
+    .content {
+      margin-left: 220px;
+      padding: 20px;
+    }
+
+    #profileData {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+
+    #about {
+      margin-top: 40px;
+      background-color: #f3f3f3;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    h2 {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="vertical-menu">
+    <a href="register.html">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#profileData">My Details</a>
+    <a href="register.html" onclick="logout()">Logout</a>
+  </div>
+
+  <div class="content">
+    <div id="profileData">
+      <h2>Organization Infor</h2>
+    </div>
+
+    <div id="about">
+      <h2>About Us</h2>
+      <p><strong>Email:</strong> daisakorganization@gmail.com</p>
+      <p><strong>Phone:</strong> +255 615 120 232</p>
+      <p><strong>Address:</strong> P.O. Box 12345, Arusha, Tanzania</p>
+      <p><strong>Location:</strong> Njiro Hill, Arusha</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
